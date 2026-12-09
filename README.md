@@ -30,11 +30,11 @@ Weather Screens
 
  Search City Screens
 
-<img src="search City.jpg" width="220"/> | <img src="search City 2.jpg" width="220"/>
+<img src="search city.jpg" width="220"/> | <img src="search city 2.jpg" width="220"/>
 
 Saved City & Logout
 
-<img src="saved City.jpg" width="220"/> | <img src="logout.jpg" width="220"/>
+<img src="saved city.jpg" width="220"/> | <img src="logout.jpg" width="220"/>
 
  🛠️ Tech Stack
 
