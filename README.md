@@ -22,19 +22,19 @@ The app also includes account authentication, saved cities, customizable tempera
 
 ### Login & Sign Up
 
-<img src="screenshots/login.jfif" width="220"/> | <img src="screenshots/sign in.jfif" width="220"/>
+<img src="screenshots/login.jpg" width="220"/> | <img src="screenshots/sign in.jpg" width="220"/>
 
 Weather Screens
 
-<img src="screenshots/weather 1.jfif" width="220"/> | <img src="screenshots/weather 2.jfif" width="220"/>
+<img src="screenshots/weather 1.jpg" width="220"/> | <img src="screenshots/weather 2.jpg" width="220"/>
 
  Search City Screens
 
-<img src="screenshots/search City.jfif" width="220"/> | <img src="screenshots/search City 2.jfif" width="220"/>
+<img src="screenshots/search City.jpg" width="220"/> | <img src="screenshots/search City 2.jpg" width="220"/>
 
 Saved City & Logout
 
-<img src="screenshots/saved City.jfif" width="220"/> | <img src="screenshots/logout.jfif" width="220"/>
+<img src="screenshots/saved City.jpg" width="220"/> | <img src="screenshots/logout.jpg" width="220"/>
 
  🛠️ Tech Stack
 
