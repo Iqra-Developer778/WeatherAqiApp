@@ -22,7 +22,7 @@ The app also includes account authentication, saved cities, customizable tempera
 
 ### Login & Sign Up
 
-<img src="screenshots/login.jpg" width="220"/> | <img src="screenshots/sign in.jpg" width="220"/>
+<img src="login.jpg" width="220"/> | <img src="screenshots/sign in.jpg" width="220"/>
 
 Weather Screens
 
